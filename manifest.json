@@ -1,0 +1,23 @@
+{
+  "name": "@local/dsh-cleanup",
+  "version": "1.1.0",
+  "author": "前FTL土著",
+  "bilibiliUid": "515883810",
+  "homepage": "https://space.bilibili.com/515883810",
+  "build": "2026-12-24T14:55:29.880Z",
+  "minified": true,
+  "note": "Hash manifest; used by install.ps1 and startup integrity self-check. Not a private-key signature.",
+  "files": {
+    "client.js": "28ea70abf5a850700b29db07bc00616305b8eef15741fd117c323294d03b4a9e",
+    "index.js": "91851596a6e57e672bd1f760e3f7f8fa4ac3869a25d33dfaf6dca27f7c2c3257",
+    "package.json": "33f2ffe51eea76625e2828cd66aab9415c0601201b9976f0b62c2973b16c32a7",
+    "cordis.patch.yml": "a85b75f483560b94526e9142091c243cc9e2dc001409c4de8d33ea55a2b16718",
+    "icon.svg": "e64045a9408e8f6767aa8d19bdcd94e1f881cb5258734a79ecc9ba5fa43418e1",
+    "install.ps1": "8c2724e79f3de0af05da2130416a27f8b2c16df707634f5066dbe5523293b549",
+    "README.md": "8417fda756cba072e76a034c205c5ac55fa5fbd7b858134361ff83c941a244b5",
+    "LICENSE": "98ff517c675e62fdfb8ac5c424e01d822ec3d4a474528559c5723cdf1431776d",
+    "NOTICE": "c2db4f7ba917ad7d9faf6ddd22b42351a2067ebd783d0cb1424ba58bc32101c9",
+    "locale/en.json": "37dc4de0f387e7453846199b7d132a6b2f0b4f99a4c3838b73dea5b7cbc646bd",
+    "locale/zh.json": "d8d64d4b5d1a352dd90b9d91cd84d90253de1b64c1844645e562c64c8764529a"
+  }
+}
