@@ -1,0 +1,2 @@
+# Keep release bytes unchanged so manifest hashes stay valid on Windows clones.
+* -text
